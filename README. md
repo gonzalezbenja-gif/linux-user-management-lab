@@ -1,0 +1,34 @@
+LINUX USER MANAGEMENT LAB
+Descripción
+Laboratorio realizado en Kali Linux para practicar la administración de usuarios locales, privilegios administrativos administrativos y autenticación en sistemas de Linux
+Objetivos
+* Enumerar usuarios del sistems
+* Identificar usuarios humanos y cuentas de servicios 
+* Escalar privilegios mediante sudo
+* Crear usuarios locales 
+* Configurar contraseñas
+* Verificar usuarios en /etc/passwd
+HERRAMIENTAS
+* Kali Linux 
+* Bash
+* useradd
+* passwd
+* sudo
+PROCEDIMIENTO
+Enumeración de usuarios
+cat /etc/passwd
+Escalación de privilegios
+sudo su -
+Creación de usuario
+useradd -c "Marcela Chagoya" mchagoya
+Configuración de contraseña
+passwd mchagoya
+Verificación
+cat /etc/passwd
+Resultados
+Se creó exitosamente el usuario mchagoya y se verificó su existencia en el sistema mediante el archivo /etc/passwd
+Competencias adquiridas
+* Administración de usuarios Linux
+* Gestión de contraseñas
+* Escalación de privilegios
+* Troubleshooting básico
